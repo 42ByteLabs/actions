@@ -22,7 +22,7 @@ inputs:
   rustup-sha256:
     description: "Expected SHA-256 hash of the downloaded rustup installer script"
     required: false
-    default: "7d0ea0f8eba7fa1ebfe998091cd7ec4501e33ec5ca6b884eb4d894d7da5170af"
+    default: "d890e2fef6fa991b19cde2e608199bc1dca4e37f41f884edf8849ff693048de6"
 
 outputs:
   rust-toolchain:
