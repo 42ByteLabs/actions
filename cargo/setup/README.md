@@ -19,7 +19,7 @@ Install Rust with `rustup` using the official installer script and a SHA-256 che
 | `targets` | `""` | Optional Rust targets separated by commas, spaces, or new lines |
 | `components` | `""` | Optional Rust components separated by commas, spaces, or new lines |
 | `rustup-url` | `https://sh.rustup.rs` | URL for the rustup installer script |
-| `rustup-sha256` | `7d0ea0f8eba7fa1ebfe998091cd7ec4501e33ec5ca6b884eb4d894d7da5170af` | Expected SHA-256 hash of the downloaded installer script |
+| `rustup-sha256` | `d890e2fef6fa991b19cde2e608199bc1dca4e37f41f884edf8849ff693048de6` | Expected SHA-256 hash of the downloaded installer script |
 
 ## Outputs
 
